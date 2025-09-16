@@ -1,0 +1,89 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 OPR/120.0.0.0 (Edition std-2)" version="28.2.3">
+  <diagram name="Page-1" id="TPIo6Of2MGtNTr5q9Cx0">
+    <mxGraphModel dx="646" dy="830" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="v-Mv4xy1jdzVmtMtNBHN-42" value="Thiết bị nhập - bàn phím/điện thoại" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="v-Mv4xy1jdzVmtMtNBHN-40" target="v-Mv4xy1jdzVmtMtNBHN-41">
+          <mxGeometry x="-0.1429" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v-Mv4xy1jdzVmtMtNBHN-40" value="Bắt Đầu" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="195" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v-Mv4xy1jdzVmtMtNBHN-51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="v-Mv4xy1jdzVmtMtNBHN-41" target="v-Mv4xy1jdzVmtMtNBHN-44">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="258" y="280" />
+              <mxPoint x="258" y="280" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v-Mv4xy1jdzVmtMtNBHN-41" value="Khách hàng điền thông tin:&lt;div&gt;- Sân bay&lt;/div&gt;&lt;div&gt;- Chuyến bay&lt;/div&gt;&lt;div&gt;- Thời gian bay&lt;/div&gt;&lt;div&gt;- Hãng hàng không&lt;/div&gt;&lt;div&gt;- Số vé cần mua&lt;/div&gt;&lt;div&gt;- Thông tin cá nhân&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="160" y="150" width="190" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="v-Mv4xy1jdzVmtMtNBHN-43" value="Input" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="100" y="180" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="v-Mv4xy1jdzVmtMtNBHN-46" value="Phần mềm quản lý" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="v-Mv4xy1jdzVmtMtNBHN-44" target="v-Mv4xy1jdzVmtMtNBHN-45">
+          <mxGeometry x="0.1655" y="-20" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="258" y="350" />
+              <mxPoint x="370" y="350" />
+              <mxPoint x="370" y="180" />
+            </Array>
+            <mxPoint y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v-Mv4xy1jdzVmtMtNBHN-48" value="Phần mèm quản lý" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="v-Mv4xy1jdzVmtMtNBHN-44" target="v-Mv4xy1jdzVmtMtNBHN-47">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v-Mv4xy1jdzVmtMtNBHN-50" value="Phần mềm quản lý" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.648;exitY=0.89;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="v-Mv4xy1jdzVmtMtNBHN-44" target="v-Mv4xy1jdzVmtMtNBHN-49">
+          <mxGeometry x="0.5099" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="429" />
+              <mxPoint x="290" y="550" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v-Mv4xy1jdzVmtMtNBHN-56" value="Phần mềm quản lý" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="v-Mv4xy1jdzVmtMtNBHN-44" target="v-Mv4xy1jdzVmtMtNBHN-53">
+          <mxGeometry x="-0.2941" y="-27" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v-Mv4xy1jdzVmtMtNBHN-44" value="Hệ thống xử lý thông tin" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="205" y="340" width="105" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="v-Mv4xy1jdzVmtMtNBHN-45" value="Xác nhận thông tin cá nhân" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="425" y="150" width="125" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="v-Mv4xy1jdzVmtMtNBHN-47" value="Xác nhận thông tin chuyến bay :&lt;div&gt;- Hãng hàng không&lt;br&gt;&lt;div&gt;- Nơi xuất phát, địa điểm hạ cánh&lt;/div&gt;&lt;div&gt;- Thời gian cất cánh&lt;/div&gt;&lt;/div&gt;&lt;div&gt;- Xác nhận số lượng (ghế ngồi)&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="425" y="300" width="125" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="v-Mv4xy1jdzVmtMtNBHN-49" value="Gửi thông tin khách hàng đên sân bay&amp;nbsp;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="427.5" y="520" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="v-Mv4xy1jdzVmtMtNBHN-52" value="Process" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="110" y="375" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="v-Mv4xy1jdzVmtMtNBHN-59" value="Thiết bị xuất - màn hình máy tính/ điện thoại" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="v-Mv4xy1jdzVmtMtNBHN-53" target="v-Mv4xy1jdzVmtMtNBHN-57">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v-Mv4xy1jdzVmtMtNBHN-53" value="Hệ thống lưu thông tin" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="197.5" y="610" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="v-Mv4xy1jdzVmtMtNBHN-55" value="Store" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="100" y="620" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="v-Mv4xy1jdzVmtMtNBHN-57" value="Hiện thị hóa đơn trên màn hình&lt;div&gt;Xuất báo cáo&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="197.5" y="780" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="v-Mv4xy1jdzVmtMtNBHN-58" value="Putout" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="100" y="795" width="60" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
